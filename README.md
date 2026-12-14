@@ -20,19 +20,17 @@
   <img src="https://img.shields.io/github/license/arco-agency/skillchain?style=flat-square&label=license" alt="skillchain license" />
 </p>
 
-Backend engineer in Rio de Janeiro. I work on APIs, data and delivery systems in **C#/.NET** and **PostgreSQL**, and on web products with **TypeScript**, Next.js, technical SEO and GEO. I also build CI/CD gates, distributed runners and coding-agent harnesses, and maintain [skillchain](https://github.com/arco-agency/skillchain) at [@arco-agency](https://github.com/arco-agency), a CLI that audits Agent Skills and MCP servers before a coding agent loads them.
+Backend engineer in Rio de Janeiro. I build APIs and data-heavy systems in **C#/.NET** and **PostgreSQL**, and web products in **TypeScript** and Next.js. I like failure modes that are easy to see: typed contracts, tests against real databases, deterministic lockfiles and CI that fails on drift.
 
-Recent backend work includes ASP.NET Core services on .NET 11 with OpenAPI contracts, health checks and queue consumers backed by PostgreSQL fencing and a dead-letter queue; PostgreSQL migrations with row-level security and schema/parity gates; and TypeScript/Bun CLIs with strict types, offline scanners and deterministic lockfiles. I also use Go, Rust and Zig for lower-level tools, and previously worked on enterprise .NET integrations and a production real-estate platform.
+Most of my open-source time goes into [skillchain](https://github.com/arco-agency/skillchain) at [@arco-agency](https://github.com/arco-agency): an offline CLI that audits Agent Skills and MCP servers before a coding agent loads them. It checks specs, scans for prompt injection, leaked secrets and dangerous permissions, estimates token cost, writes a deterministic `skills.lock.json`, and fails when an installed copy drifts.
 
-## CI/CD & agent harnesses
+I also build [Seyro](https://concursos.consultingarco.com), a study workspace that turns a Brazilian public-exam edital into plans, lessons and review; and [ARCO](https://consultingarco.com), where I ship web applications and lead capture for small businesses.
 
-For delivery, I build CI/CD gates and runners rather than only pipeline YAML: hermetic typecheck/build/test steps, TypeScript 7 and .NET/Roslyn checks, parallel jobs, contract gates between TypeScript and C#, and distributed workers on Cloudflare Workers, Durable Objects, Queues and D1.
+## What else I work on
 
-For coding agents, I work on the harness layer: skill routing and catalogs, hooks and permission boundaries, MCP server configuration, subagent delegation, session and handoff tooling, and isolated worktrees, maintained across Codex, Claude Code and OpenCode.
-
-## Technical SEO & GEO
-
-I treat technical SEO and GEO as engineering constraints tested in CI, not post-launch clean-up. Crawlability gates run against the plain HTTP response with JavaScript disabled, checking status codes and soft 404s, canonical URLs, titles and descriptions, a semantic H1, internal links, JSON-LD and sitemaps. I also build Search Console URL Inspection audits with explicit denominators, production smoke tests for sitemap and robots, and structured-data and `llms.txt` coverage for AI answer engines.
+- **CI/CD and agent harnesses.** Hermetic typecheck/build/test gates, .NET/Roslyn and TypeScript 7 checks, contract gates between TypeScript and C#, and distributed workers on Cloudflare Workers, Durable Objects, Queues and D1. On the agent side: skill routing, hooks and permission boundaries, MCP configuration, subagents, handoff tooling and isolated worktrees for Codex, Claude Code and OpenCode.
+- **Technical SEO and GEO.** Crawlability gates against the plain HTTP response with JavaScript off (soft 404s, canonicals, H1, JSON-LD, sitemaps), Search Console URL Inspection audits with explicit denominators, and production smoke tests for sitemap, robots and `llms.txt`.
+- **Lower-level tools.** Go, Rust and Zig when the problem sits below the web stack; the current Zig piece is a TUI renderer that turns a JSON spec into terminal UI.
 
 ## Selected work
 
