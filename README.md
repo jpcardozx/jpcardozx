@@ -20,9 +20,15 @@
   <img src="https://img.shields.io/github/license/arco-agency/skillchain?style=flat-square&label=license" alt="skillchain license" />
 </p>
 
-Backend engineer in Rio de Janeiro. I work on APIs, data and delivery systems in **C#/.NET** and **PostgreSQL**, and on web products with **TypeScript**, Next.js, technical SEO and GEO. I maintain [skillchain](https://github.com/arco-agency/skillchain) at [@arco-agency](https://github.com/arco-agency), a CLI that audits Agent Skills and MCP servers before a coding agent loads them.
+Backend engineer in Rio de Janeiro. I work on APIs, data and delivery systems in **C#/.NET** and **PostgreSQL**, and on web products with **TypeScript**, Next.js, technical SEO and GEO. I also build CI/CD gates, distributed runners and coding-agent harnesses, and maintain [skillchain](https://github.com/arco-agency/skillchain) at [@arco-agency](https://github.com/arco-agency), a CLI that audits Agent Skills and MCP servers before a coding agent loads them.
 
 Recent backend work includes ASP.NET Core services on .NET 11 with OpenAPI contracts, health checks and queue consumers backed by PostgreSQL fencing and a dead-letter queue; PostgreSQL migrations with row-level security and schema/parity gates; and TypeScript/Bun CLIs with strict types, offline scanners and deterministic lockfiles. I also use Go, Rust and Zig for lower-level tools, and previously worked on enterprise .NET integrations and a production real-estate platform.
+
+## CI/CD & agent harnesses
+
+For delivery, I build CI/CD gates and runners rather than only pipeline YAML: hermetic typecheck/build/test steps, TypeScript 7 and .NET/Roslyn checks, parallel jobs, contract gates between TypeScript and C#, and distributed workers on Cloudflare Workers, Durable Objects, Queues and D1.
+
+For coding agents, I work on the harness layer: skill routing and catalogs, hooks and permission boundaries, MCP server configuration, subagent delegation, session and handoff tooling, and isolated worktrees, maintained across Codex, Claude Code and OpenCode.
 
 ## Technical SEO & GEO
 
@@ -53,4 +59,4 @@ I treat technical SEO and GEO as engineering constraints tested in CI, not post-
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
 </p>
 
-<sub>Also working with: Google Search Console · GA4 · JSON-LD · Cloudflare Workers/Durable Objects</sub>
+<sub>Also working with: GitHub Actions · Cloudflare Workers/Durable Objects · Google Search Console · GA4 · JSON-LD</sub>
